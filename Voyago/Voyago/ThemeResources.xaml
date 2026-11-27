@@ -6,7 +6,7 @@
   <ResourceDictionary.MergedDictionaries>
     <utus:SimpleToolkitTheme DefaultFontFamily="ms-appx:///Uno.Fonts.Roboto/Fonts/Roboto-Regular.ttf#Roboto">
       <utus:SimpleToolkitTheme.Colors>
-        <ut:ThemeColors PrimarySeed="#1E63D6" SecondarySeed="#E2674A" TertiarySeed="#E3A72F"
+        <ut:ThemeColors PrimarySeed="#7B3FC4" SecondarySeed="#E2674A" TertiarySeed="#E3A72F"
                         OverrideSource="ms-appx:///ColorOverrides.xaml" />
       </utus:SimpleToolkitTheme.Colors>
       <utus:SimpleToolkitTheme.FontOverrideDictionary>
