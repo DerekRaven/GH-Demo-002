@@ -16,7 +16,7 @@
             <Border Grid.Column="0" Width="38" Height="38" CornerRadius="{ThemeResource RadiusFullCornerRadius}" Background="{ThemeResource PrimaryBrush}">
                 <TextBlock Text="{Binding UserInitials}" Style="{StaticResource LabelMedium}" Foreground="{ThemeResource OnPrimaryBrush}" HorizontalAlignment="Center" VerticalAlignment="Center" />
             </Border>
-            <TextBlock Grid.Column="1" Text="Voyago" FontWeight="Bold" FontSize="22" Foreground="{ThemeResource PrimaryBrush}" HorizontalAlignment="Left" VerticalAlignment="Center" Margin="12,0,0,0" CharacterSpacing="20" />
+            <TextBlock Grid.Column="1" Text="Discover" FontWeight="Bold" FontSize="22" Foreground="{ThemeResource PrimaryBrush}" HorizontalAlignment="Left" VerticalAlignment="Center" Margin="12,0,0,0" CharacterSpacing="20" />
             <Button Grid.Column="2" Style="{StaticResource IconButtonStyle}" AutomationProperties.Name="Notifications">
                 <Viewbox Width="20" Height="20">
                     <Path Data="{Binding Converter={StaticResource Icon}, ConverterParameter=alert}" Fill="{ThemeResource OnSurfaceVariantBrush}" Stretch="Uniform" />
