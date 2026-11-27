@@ -19,13 +19,13 @@
   <ResourceDictionary.ThemeDictionaries>
 
     <ResourceDictionary x:Key="Light">
-      <Color x:Key="BackgroundColor">#F5F1FB</Color>
+      <Color x:Key="BackgroundColor">#F1F8F7</Color>
       <Color x:Key="SurfaceColor">#FFFFFF</Color>
     </ResourceDictionary>
 
     <ResourceDictionary x:Key="Default">
-      <Color x:Key="BackgroundColor">#2E283F</Color>
-      <Color x:Key="SurfaceColor">#3D3658</Color>
+      <Color x:Key="BackgroundColor">#0F2A2E</Color>
+      <Color x:Key="SurfaceColor">#193C41</Color>
     </ResourceDictionary>
 
   </ResourceDictionary.ThemeDictionaries>
