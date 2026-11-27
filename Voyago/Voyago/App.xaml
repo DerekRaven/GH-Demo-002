@@ -13,7 +13,7 @@
         <XamlControlsResources xmlns="using:Microsoft.UI.Xaml.Controls" />
         <utus:SimpleToolkitTheme DefaultFontFamily="ms-appx:///Uno.Fonts.Roboto/Fonts/Roboto-Regular.ttf#Roboto">
           <utus:SimpleToolkitTheme.Colors>
-            <ut:ThemeColors PrimarySeed="#0E7C86" SecondarySeed="#E2674A" TertiarySeed="#E3A72F"
+            <ut:ThemeColors PrimarySeed="#1E63D6" SecondarySeed="#E2674A" TertiarySeed="#E3A72F"
                             OverrideSource="ms-appx:///ColorOverrides.xaml" />
           </utus:SimpleToolkitTheme.Colors>
           <utus:SimpleToolkitTheme.FontOverrideDictionary>
