@@ -63,4 +63,4 @@
     <HotDesignPreviewsFolder>Previews</HotDesignPreviewsFolder>
   </PropertyGroup>
 
-<ItemGroup><PackageReference Include="Uno.UI.HotDesign" VersionOverride="2.2.0-dev.34" /></ItemGroup></Project>
+<ItemGroup><PackageReference Include="Uno.UI.HotDesign" VersionOverride="2.2.0-dev.218" /></ItemGroup></Project>

@@ -29,7 +29,7 @@
                 <StackPanel Padding="16,24,16,0" Spacing="14">
                     <StackPanel Spacing="{ThemeResource Space150}">
                         <TextBlock Text="READY FOR YOUR NEXT ESCAPE?" Style="{StaticResource SectionLabel}" />
-                        <TextBlock Text="{Binding GreetingText}" Style="{StaticResource DisplaySmall}" Foreground="{ThemeResource OnBackgroundBrush}" TextWrapping="Wrap" />
+                        <TextBlock Text="Where do you want to explore today?!" Style="{StaticResource DisplaySmall}" Foreground="{ThemeResource OnBackgroundBrush}" TextWrapping="Wrap" />
                     </StackPanel>
 
                     <utu:CardContentControl Style="{StaticResource ElevatedCardContentControlStyle}" HorizontalAlignment="Stretch" CornerRadius="{ThemeResource RadiusFullCornerRadius}" IsClickable="True" uen:Navigation.Request="Search" AutomationProperties.Name="Search destinations, flights and hotels">

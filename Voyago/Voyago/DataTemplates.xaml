@@ -12,10 +12,8 @@
     page), and a template inflated outside its page — by a preview, or inside a FeedView — can still
     resolve its {StaticResource}s, which an inline page resource cannot. SearchPage's two templates
     were already keyed but lived in its <Page.Resources>, which is app-invisible: same problem.
-
     Merged into App.xaml AFTER Styles.xaml, so these templates consume that file's styles, tokens and
     converters by key.
-
     Every card here opens a destination through uen:Navigation.Request / Navigation.Data. Those are
     attached properties the navigator resolves by walking up to the nearest region, so they are
     namescope-independent: they survive both the move into this file and being nested one level
@@ -68,7 +66,7 @@
                             AutomationProperties.Name="{Binding Label}">
         <StackPanel HorizontalAlignment="Center" VerticalAlignment="Center" Spacing="7" Padding="8,12">
             <Viewbox Width="24" Height="24" HorizontalAlignment="Center">
-                <Path Data="{Binding Label, Converter={StaticResource Icon}}" Fill="{ThemeResource PrimaryBrush}" Stretch="Uniform" />
+                <Path Data="{Binding Label, Converter={StaticResource Icon}}" Fill="Blue" Stretch="Uniform" />
             </Viewbox>
             <TextBlock Text="{Binding Label}" Style="{StaticResource LabelSmall}" Foreground="{ThemeResource OnSurfaceVariantBrush}" HorizontalAlignment="Center" TextAlignment="Center" />
         </StackPanel>
