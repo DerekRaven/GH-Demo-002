@@ -11,7 +11,12 @@ public sealed partial class App : Application
 
     protected override void OnLaunched(LaunchActivatedEventArgs args)
     {
-        _window = new Window { Content = new MainPage() };
+        _window = new Window();
+#if DEBUG
+        _window.UseStudio();
+#endif
+
+        _window.Content = new MainPage();
         _window.Activate();
     }
 }
