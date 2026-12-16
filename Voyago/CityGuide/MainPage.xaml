@@ -1,0 +1,28 @@
+<Page x:Class="CityGuide.MainPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      Background="#7B2CBF">
+
+  <StackPanel HorizontalAlignment="Center"
+              VerticalAlignment="Center"
+              Margin="24"
+              Spacing="12">
+    <TextBlock Text="CityGuide"
+               FontSize="32"
+               FontWeight="SemiBold"
+               Foreground="White"
+               TextAlignment="Center"
+               TextWrapping="Wrap" />
+    <TextBlock Text="What to see when you get there"
+               FontSize="18"
+               Foreground="White"
+               TextAlignment="Center"
+               TextWrapping="Wrap" />
+    <TextBlock Text="Voyago/CityGuide/CityGuide.csproj"
+               FontSize="14"
+               Foreground="White"
+               Opacity="0.8"
+               TextAlignment="Center"
+               TextWrapping="Wrap" />
+  </StackPanel>
+</Page>
